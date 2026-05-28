@@ -1,2 +1,4 @@
 .DS_Store
 /content/ideas/
+/public/
+/.hugo_build.lock
